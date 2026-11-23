@@ -81,13 +81,17 @@
         {% endif %}
       </ilw-content>
        {% if preview_tag %}
-       <ilw-content>
-          <label for="preview">Builder or Preview:</label>
-          <select id="preview" style="width: calc(100% - 50px);">
-            <option value="builder" selected>Builder</option>
-            <option value="preview">Preview (latest production only)</option>
-            <option value="previewdev">Preview (latest development only)</option>
-          </select>
+         <ilw-content>
+           {% if use_custom_url %}
+            <p>Custom Builder Options</p>
+          {% else %}
+            <label for="preview">Builder or Preview:</label>
+            <select id="preview" style="width: calc(100% - 50px);">
+              <option value="builder" selected>Builder</option>
+              <option value="preview">Preview (latest production only)</option>
+              <option value="previewdev">Preview (latest development only)</option>
+            </select>
+          {% endif %}
           <p><a class="ilw-button" href="#advanced">Advanced Options</a></p>
        </ilw-content>
        {% else %}
