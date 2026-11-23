@@ -81,3 +81,7 @@ For special case components that cannot be duplicated inside of the builder webs
 6. If you do not want to have any automatic builders, remove the versions/ file and the versions array in your components json. 
 
 Note: If this component is updated, its custom builder page will need to be updated manually with it. 
+
+The mega-menu builder has [production](./site/components_iframe/megamenu.md) and [development](./site/components_iframe/megamenu-dev.md) templates. Their `customtemplates` paths are `/component/ilw-header-megamenu/custom/index.html` and `/component/ilw-header-megamenu/custom-dev/index.html`, respectively.
+
+The page builder has [production](./site/components_iframe/page.md) and [development](./site/components_iframe/page-dev.md) templates. Their `customtemplates` paths are `/component/ilw-page/custom/index.html` and `/component/ilw-page/custom-dev/index.html`, respectively.
